@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800">
+<defs>
+<linearGradient id="esky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2a6db5"/><stop offset="50%" stop-color="#5898d4"/><stop offset="80%" stop-color="#89bfe8"/><stop offset="100%" stop-color="#b8d8f0"/></linearGradient>
+<linearGradient id="eground" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#4a7a30"/><stop offset="100%" stop-color="#2a5018"/></linearGradient>
+<linearGradient id="epanel" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2a4a7a"/><stop offset="100%" stop-color="#1a3060"/></linearGradient>
+</defs>
+<!-- Sky background -->
+<rect width="1280" height="800" fill="url(#esky)"/>
+<!-- Sun -->
+<ellipse cx="1100" cy="130" rx="70" ry="70" fill="#ffe040" opacity="0.3"/>
+<ellipse cx="1100" cy="130" rx="48" ry="48" fill="#ffe040" opacity="0.5"/>
+<circle cx="1100" cy="130" r="38" fill="#ffe87a"/>
+<circle cx="1100" cy="130" r="28" fill="#fff5a0"/>
+<g stroke="#ffe040" stroke-width="2.5" opacity="0.5" stroke-linecap="round">
+  <line x1="1100" y1="76" x2="1100" y2="62"/><line x1="1100" y1="184" x2="1100" y2="198"/>
+  <line x1="1046" y1="130" x2="1032" y2="130"/><line x1="1154" y1="130" x2="1168" y2="130"/>
+  <line x1="1062" y1="92" x2="1052" y2="82"/><line x1="1138" y1="168" x2="1148" y2="178"/>
+  <line x1="1138" y1="92" x2="1148" y2="82"/><line x1="1062" y1="168" x2="1052" y2="178"/>
+</g>
+<!-- Cloud -->
+<ellipse cx="240" cy="140" rx="80" ry="28" fill="#fff" opacity="0.55"/>
+<ellipse cx="186" cy="148" rx="52" ry="24" fill="#fff" opacity="0.55"/>
+<ellipse cx="308" cy="148" rx="52" ry="24" fill="#fff" opacity="0.55"/>
+<!-- Ground -->
+<rect x="0" y="440" width="1280" height="360" fill="url(#eground)"/>
+<rect x="0" y="430" width="1280" height="18" fill="#b8d090" opacity="0.5"/>
+<!-- Solar panel rows (6 rows) -->
+<g transform="translate(0,0)">
+<rect x="20" y="562" width="130" height="64" rx="2" fill="url(#epanel)" stroke="#3060a0" stroke-width="1"/>
+<line x1="65" y1="562" x2="65" y2="626" stroke="#3a60a8" stroke-width="1" opacity="0.5"/>
+<line x1="20" y1="594" x2="150" y2="594" stroke="#3a60a8" stroke-width="0.8" opacity="0.5"/>
+<rect x="162" y="562" width="130" height="64" rx="2" fill="url(#epanel)" stroke="#3060a0" stroke-width="1"/>
+<line x1="207" y1="562" x2="207" y2="626" stroke="#3a60a8" stroke-width="1" opacity="0.5"/>
+<line x1="162" y1="594" x2="292" y2="594" stroke="#3a60a8" stroke-width="0.8" opacity="0.5"/>
+<rect x="304" y="562" width="130" height="64" rx="2" fill="url(#epanel)" stroke="#3060a0" stroke-width="1"/>
+<line x1="349" y1="562" x2="349" y2="626" stroke="#3a60a8" stroke-width="1" opacity="0.5"/>
+<line x1="304" y1="594" x2="434" y2="594" stroke="#3a60a8" stroke-width="0.8" opacity="0.5"/>
+<rect x="446" y="562" width="130" height="64" rx="2" fill="url(#epanel)" stroke="#3060a0" stroke-width="1"/>
+<line x1="491" y1="562" x2="491" y2="626" stroke="#3a60a8" stroke-width="1" opacity="0.5"/>
+<rect x="588" y="562" width="130" height="64" rx="2" fill="url(#epanel)" stroke="#3060a0" stroke-width="1"/>
+<line x1="633" y1="562" x2="633" y2="626" stroke="#3a60a8" stroke-width="1" opacity="0.5"/>
+<rect x="730" y="562" width="130" height="64" rx="2" fill="url(#epanel)" stroke="#3060a0" stroke-width="1"/>
+<rect x="872" y="562" width="130" height="64" rx="2" fill="url(#epanel)" stroke="#3060a0" stroke-width="1"/>
+<rect x="1014" y="562" width="130" height="64" rx="2" fill="url(#epanel)" stroke="#3060a0" stroke-width="1"/>
+<rect x="1156" y="562" width="104" height="64" rx="2" fill="url(#epanel)" stroke="#3060a0" stroke-width="1"/>
+</g>
+<g transform="translate(0,-86)" opacity="0.88">
+<rect x="30" y="562" width="110" height="55" rx="2" fill="url(#epanel)" stroke="#2a5090" stroke-width="1"/>
+<line x1="30" y1="589" x2="140" y2="589" stroke="#3a60a8" stroke-width="0.7" opacity="0.5"/>
+<rect x="150" y="562" width="110" height="55" rx="2" fill="url(#epanel)" stroke="#2a5090" stroke-width="1"/>
+<rect x="270" y="562" width="110" height="55" rx="2" fill="url(#epanel)" stroke="#2a5090" stroke-width="1"/>
+<rect x="390" y="562" width="110" height="55" rx="2" fill="url(#epanel)" stroke="#2a5090" stroke-width="1"/>
+<rect x="510" y="562" width="110" height="55" rx="2" fill="url(#epanel)" stroke="#2a5090" stroke-width="1"/>
+<rect x="630" y="562" width="110" height="55" rx="2" fill="url(#epanel)" stroke="#2a5090" stroke-width="1"/>
+<rect x="750" y="562" width="110" height="55" rx="2" fill="url(#epanel)" stroke="#2a5090" stroke-width="1"/>
+<rect x="870" y="562" width="110" height="55" rx="2" fill="url(#epanel)" stroke="#2a5090" stroke-width="1"/>
+<rect x="990" y="562" width="110" height="55" rx="2" fill="url(#epanel)" stroke="#2a5090" stroke-width="1"/>
+<rect x="1110" y="562" width="110" height="55" rx="2" fill="url(#epanel)" stroke="#2a5090" stroke-width="1"/>
+</g>
+<g transform="translate(0,-160)" opacity="0.75">
+<rect x="40" y="562" width="92" height="46" rx="2" fill="url(#epanel)" stroke="#244070" stroke-width="1"/>
+<rect x="142" y="562" width="92" height="46" rx="2" fill="url(#epanel)" stroke="#244070" stroke-width="1"/>
+<rect x="244" y="562" width="92" height="46" rx="2" fill="url(#epanel)" stroke="#244070" stroke-width="1"/>
+<rect x="346" y="562" width="92" height="46" rx="2" fill="url(#epanel)" stroke="#244070" stroke-width="1"/>
+<rect x="448" y="562" width="92" height="46" rx="2" fill="url(#epanel)" stroke="#244070" stroke-width="1"/>
+<rect x="550" y="562" width="92" height="46" rx="2" fill="url(#epanel)" stroke="#244070" stroke-width="1"/>
+<rect x="652" y="562" width="92" height="46" rx="2" fill="url(#epanel)" stroke="#244070" stroke-width="1"/>
+<rect x="754" y="562" width="92" height="46" rx="2" fill="url(#epanel)" stroke="#244070" stroke-width="1"/>
+<rect x="856" y="562" width="92" height="46" rx="2" fill="url(#epanel)" stroke="#244070" stroke-width="1"/>
+<rect x="958" y="562" width="92" height="46" rx="2" fill="url(#epanel)" stroke="#244070" stroke-width="1"/>
+<rect x="1060" y="562" width="92" height="46" rx="2" fill="url(#epanel)" stroke="#244070" stroke-width="1"/>
+<rect x="1162" y="562" width="78" height="46" rx="2" fill="url(#epanel)" stroke="#244070" stroke-width="1"/>
+</g>
+<g transform="translate(0,-222)" opacity="0.6">
+<rect x="50" y="562" width="76" height="38" rx="1" fill="#2a4880" stroke="#1e3860" stroke-width="1"/>
+<rect x="136" y="562" width="76" height="38" rx="1" fill="#2a4880" stroke="#1e3860" stroke-width="1"/>
+<rect x="222" y="562" width="76" height="38" rx="1" fill="#2a4880" stroke="#1e3860" stroke-width="1"/>
+<rect x="308" y="562" width="76" height="38" rx="1" fill="#2a4880" stroke="#1e3860" stroke-width="1"/>
+<rect x="394" y="562" width="76" height="38" rx="1" fill="#2a4880" stroke="#1e3860" stroke-width="1"/>
+<rect x="480" y="562" width="76" height="38" rx="1" fill="#2a4880" stroke="#1e3860" stroke-width="1"/>
+<rect x="566" y="562" width="76" height="38" rx="1" fill="#2a4880" stroke="#1e3860" stroke-width="1"/>
+<rect x="652" y="562" width="76" height="38" rx="1" fill="#2a4880" stroke="#1e3860" stroke-width="1"/>
+<rect x="738" y="562" width="76" height="38" rx="1" fill="#2a4880" stroke="#1e3860" stroke-width="1"/>
+<rect x="824" y="562" width="76" height="38" rx="1" fill="#2a4880" stroke="#1e3860" stroke-width="1"/>
+<rect x="910" y="562" width="76" height="38" rx="1" fill="#2a4880" stroke="#1e3860" stroke-width="1"/>
+<rect x="996" y="562" width="76" height="38" rx="1" fill="#2a4880" stroke="#1e3860" stroke-width="1"/>
+<rect x="1082" y="562" width="76" height="38" rx="1" fill="#2a4880" stroke="#1e3860" stroke-width="1"/>
+<rect x="1168" y="562" width="72" height="38" rx="1" fill="#2a4880" stroke="#1e3860" stroke-width="1"/>
+</g>
+<g transform="translate(0,-272)" opacity="0.45">
+<rect x="60" y="562" width="62" height="32" rx="1" fill="#2a4880" stroke="#1a3060" stroke-width="1"/>
+<rect x="132" y="562" width="62" height="32" rx="1" fill="#2a4880" stroke="#1a3060" stroke-width="1"/>
+<rect x="204" y="562" width="62" height="32" rx="1" fill="#2a4880" stroke="#1a3060" stroke-width="1"/>
+<rect x="276" y="562" width="62" height="32" rx="1" fill="#2a4880" stroke="#1a3060" stroke-width="1"/>
+<rect x="348" y="562" width="62" height="32" rx="1" fill="#2a4880" stroke="#1a3060" stroke-width="1"/>
+<rect x="420" y="562" width="62" height="32" rx="1" fill="#2a4880" stroke="#1a3060" stroke-width="1"/>
+<rect x="492" y="562" width="62" height="32" rx="1" fill="#2a4880" stroke="#1a3060" stroke-width="1"/>
+<rect x="564" y="562" width="62" height="32" rx="1" fill="#2a4880" stroke="#1a3060" stroke-width="1"/>
+<rect x="636" y="562" width="62" height="32" rx="1" fill="#2a4880" stroke="#1a3060" stroke-width="1"/>
+<rect x="708" y="562" width="62" height="32" rx="1" fill="#2a4880" stroke="#1a3060" stroke-width="1"/>
+<rect x="780" y="562" width="62" height="32" rx="1" fill="#2a4880" stroke="#1a3060" stroke-width="1"/>
+<rect x="852" y="562" width="62" height="32" rx="1" fill="#2a4880" stroke="#1a3060" stroke-width="1"/>
+<rect x="924" y="562" width="62" height="32" rx="1" fill="#2a4880" stroke="#1a3060" stroke-width="1"/>
+<rect x="996" y="562" width="62" height="32" rx="1" fill="#2a4880" stroke="#1a3060" stroke-width="1"/>
+<rect x="1068" y="562" width="62" height="32" rx="1" fill="#2a4880" stroke="#1a3060" stroke-width="1"/>
+<rect x="1140" y="562" width="62" height="32" rx="1" fill="#2a4880" stroke="#1a3060" stroke-width="1"/>
+</g>
+<!-- Overlay stat cards -->
+<rect x="28" y="20" width="200" height="104" rx="14" fill="rgba(255,255,255,0.9)" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+<text x="46" y="52" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="13" fill="#6e6e7a">今日发电量</text>
+<text x="46" y="96" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="32" font-weight="700" fill="#e07a10">6,820</text>
+<text x="170" y="96" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="14" fill="#9aa0a8">MWh</text>
+<rect x="28" y="138" width="200" height="104" rx="14" fill="rgba(255,255,255,0.9)" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+<text x="46" y="170" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="13" fill="#6e6e7a">在线率</text>
+<text x="46" y="214" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="32" font-weight="700" fill="#17a673">99.1%</text>
+<rect x="1052" y="20" width="200" height="104" rx="14" fill="rgba(255,255,255,0.9)" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+<text x="1070" y="52" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="13" fill="#6e6e7a">总装机容量</text>
+<text x="1070" y="96" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="32" font-weight="700" fill="#2f6bff">1,240</text>
+<text x="1192" y="96" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="14" fill="#9aa0a8">MW</text>
+<rect x="1052" y="138" width="200" height="104" rx="14" fill="rgba(255,255,255,0.9)" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+<text x="1070" y="170" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="13" fill="#6e6e7a">接入电站</text>
+<text x="1070" y="214" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="32" font-weight="700" fill="#1d1d1f">68 <tspan font-size="15" fill="#9aa0a8">座</tspan></text>
+<!-- Bottom info bar -->
+<rect x="0" y="726" width="1280" height="74" fill="rgba(8,20,40,0.75)"/>
+<text x="50" y="754" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="13" fill="#8aaac8">PR 性能比</text>
+<text x="50" y="782" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="20" font-weight="700" fill="#e07a10">83.6%</text>
+<text x="240" y="754" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="13" fill="#8aaac8">月发电量</text>
+<text x="240" y="782" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="20" font-weight="700" fill="#fff">18.4万MWh</text>
+<text x="480" y="754" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="13" fill="#8aaac8">减排CO₂</text>
+<text x="480" y="782" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="20" font-weight="700" fill="#17a673">110万吨/年</text>
+<text x="720" y="754" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="13" fill="#8aaac8">实时功率</text>
+<text x="720" y="782" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="20" font-weight="700" fill="#fff">312.6 MW</text>
+<text x="960" y="754" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="13" fill="#8aaac8">节约标煤</text>
+<text x="960" y="782" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="20" font-weight="700" fill="#fff">42万吨/年</text>
+<circle cx="1210" cy="758" r="24" fill="rgba(255,255,255,0.12)" stroke="#17a673" stroke-width="2"/>
+<text x="1210" y="763" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="10" font-weight="600" fill="#17a673" text-anchor="middle">正常运行</text>
+</svg>
